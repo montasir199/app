@@ -177,7 +177,7 @@ class _HomeScreenState extends State<HomeScreen> {
         ],
       ),
       body: _loading
-          ? const Center(
+          ? Center(
               child: Semantics(
                 label: 'جارٍ تحميل الدروس',
                 child: CircularProgressIndicator(),
