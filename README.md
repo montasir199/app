@@ -7,7 +7,7 @@ Kalima is an offline-first Flutter app for Arabic speakers learning English voca
 - Arabic-first lesson catalogue organized by level, topic, and lesson.
 - English vocabulary cards with Arabic meanings, pronunciation hints, and bilingual examples.
 - Listening, meaning-choice, recall, and spelling practice, plus a review queue for missed words.
-- Local progress for mastered vocabulary, review items, and the last lesson position.
+- Local progress, expanding spaced-repetition intervals, a daily learning streak, and review of missed or due words.
 - Responsive layouts, Arabic RTL, visible lesson-loading errors, and accessible labels.
 - Bundled A1 and A2 lesson content; no external media assets are required.
 

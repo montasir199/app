@@ -126,10 +126,11 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<void> _openReview() async {
+    final reviewIds = _progress.reviewWordIdsAt(DateTime.now());
     final missedWords = [
       for (final lesson in _lessons)
         for (final word in lesson.words)
-          if ((_progress.mistakeCounts[word.id] ?? 0) > 0) word,
+          if (reviewIds.contains(word.id)) word,
     ];
     if (missedWords.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
@@ -170,7 +171,7 @@ class _HomeScreenState extends State<HomeScreen> {
         title: const Text('كَلِمة'),
         actions: [
           IconButton(
-            tooltip: 'مراجعة الكلمات التي أخطأت فيها',
+            tooltip: 'مراجعة الكلمات المستحقة',
             onPressed: _loading || _loadError != null ? null : _openReview,
             icon: const Icon(Icons.replay_outlined),
           ),
@@ -202,6 +203,7 @@ class _HomeScreenState extends State<HomeScreen> {
               .where((word) => _progress.masteredWordIds.contains(word.id))
               .length,
     );
+    final dueReviewCount = _progress.dueReviewCount;
     final levels = <String, List<Lesson>>{};
     for (final lesson in _lessons) {
       levels.putIfAbsent(lesson.levelId, () => []).add(lesson);
@@ -221,6 +223,8 @@ class _HomeScreenState extends State<HomeScreen> {
                   completedWords: completedWords,
                   totalWords: totalWords,
                   mistakeCount: _progress.totalMistakes,
+                  dueReviewCount: dueReviewCount,
+                  studyStreak: _progress.studyStreakAt(DateTime.now()),
                   canResume: _progress.lastLessonId != null &&
                       (_progress.lastLessonId == 'review' ||
                           _lessons.any(
@@ -261,6 +265,8 @@ class _ProgressCard extends StatelessWidget {
     required this.completedWords,
     required this.totalWords,
     required this.mistakeCount,
+    required this.dueReviewCount,
+    required this.studyStreak,
     required this.canResume,
     required this.onResume,
   });
@@ -268,6 +274,8 @@ class _ProgressCard extends StatelessWidget {
   final int completedWords;
   final int totalWords;
   final int mistakeCount;
+  final int dueReviewCount;
+  final int studyStreak;
   final bool canResume;
   final VoidCallback onResume;
 
@@ -291,7 +299,9 @@ class _ProgressCard extends StatelessWidget {
             const SizedBox(height: 8),
             Text('$completedWords من $totalWords كلمة متقنة'),
             if (mistakeCount > 0)
-              Text('لديك $mistakeCount إجابة خاطئة للمراجعة'),
+              Text('$mistakeCount إجابة خاطئة محفوظة'),
+            Text('كلمات مستحقة للمراجعة: $dueReviewCount'),
+            Text('سلسلة التعلم: $studyStreak يوم'),
             if (canResume) ...[
               const SizedBox(height: 12),
               Align(

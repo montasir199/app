@@ -34,6 +34,66 @@ void main() {
     );
   });
 
+  test('correct answers schedule wider review intervals and count study days', () {
+    final firstDay = DateTime(2026, 1, 10, 9);
+    final firstCorrect = const ProgressData().withCorrectAnswer(
+      'hello',
+      lessonId: 'greetings',
+      wordIndex: 0,
+      at: firstDay,
+    );
+    final secondCorrect = firstCorrect.withCorrectAnswer(
+      'hello',
+      lessonId: 'greetings',
+      wordIndex: 0,
+      at: firstDay.add(const Duration(days: 1)),
+    );
+
+    expect(firstCorrect.reviewDueAt['hello'], firstDay.add(const Duration(days: 1)));
+    expect(
+      secondCorrect.reviewDueAt['hello'],
+      firstDay.add(const Duration(days: 4)),
+    );
+    expect(secondCorrect.studyStreakAt(firstDay.add(const Duration(days: 1))), 2);
+    expect(
+      secondCorrect.reviewWordIdsAt(firstDay.add(const Duration(days: 1))),
+      isEmpty,
+    );
+  });
+
+  test('an incorrect answer makes the word immediately due again', () {
+    final now = DateTime(2026, 2, 1, 12);
+    final mastered = const ProgressData().withCorrectAnswer(
+      'hello',
+      lessonId: 'greetings',
+      wordIndex: 0,
+      at: now.subtract(const Duration(days: 5)),
+    );
+    final missed = mastered.withMistake(
+      'hello',
+      lessonId: 'greetings',
+      wordIndex: 0,
+      at: now,
+    );
+
+    expect(missed.reviewWordIdsAt(now), {'hello'});
+    expect(missed.correctStreaks, isEmpty);
+    expect(missed.studyStreakAt(now), 1);
+  });
+
+  test('loads progress saved before review scheduling was added', () {
+    final progress = ProgressData.fromJson({
+      'masteredWordIds': ['hello'],
+      'mistakeCounts': {},
+      'lastLessonId': 'greetings',
+      'lastWordIndex': 1,
+    });
+
+    expect(progress.masteredWordIds, {'hello'});
+    expect(progress.reviewDueAt, isEmpty);
+    expect(progress.studyDates, isEmpty);
+  });
+
   test('persists mastered words, mistakes, and the last position', () async {
     SharedPreferences.setMockInitialValues({});
     final store = ProgressStore();
