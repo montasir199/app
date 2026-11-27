@@ -97,16 +97,20 @@ void main() {
   test('persists mastered words, mistakes, and the last position', () async {
     SharedPreferences.setMockInitialValues({});
     final store = ProgressStore();
+    final answeredAt = DateTime(2026, 3, 5, 12);
     final progress = const ProgressData().withMistake(
       'hello',
       lessonId: 'greetings',
       wordIndex: 3,
+      at: answeredAt,
     );
 
     await store.save(progress);
     final loaded = await store.load();
 
     expect(loaded.mistakeCounts, {'hello': 1});
+    expect(loaded.reviewDueAt['hello'], answeredAt);
+    expect(loaded.studyDates, {'2026-03-05'});
     expect(loaded.lastLessonId, 'greetings');
     expect(loaded.lastWordIndex, 3);
   });

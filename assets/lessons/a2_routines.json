@@ -37,6 +37,54 @@
         {"id":"a2_ticket","english":"ticket","arabic":"تذكرة","pronunciation":"TIK-it","example":"I need a ticket to the city center.","exampleArabic":"أحتاج إلى تذكرة إلى وسط المدينة."},
         {"id":"a2_cross","english":"cross","arabic":"يعبر","pronunciation":"kraws","example":"Cross the road at the lights.","exampleArabic":"اعبر الطريق عند إشارة المرور."}
       ]
+    },
+    {
+      "id": "a2_weather",
+      "title": "Weather",
+      "titleArabic": "الطقس",
+      "topic": "Weather and seasons",
+      "topicArabic": "الطقس والفصول",
+      "order": 3,
+      "words": [
+        {"id":"a2_weather","english":"weather","arabic":"طقس","pronunciation":"WETH-er","example":"The weather is warm today.","exampleArabic":"الطقس دافئ اليوم."},
+        {"id":"a2_sunny","english":"sunny","arabic":"مشمس","pronunciation":"SUN-ee","example":"It is sunny this morning.","exampleArabic":"الجو مشمس هذا الصباح."},
+        {"id":"a2_cloudy","english":"cloudy","arabic":"غائم","pronunciation":"KLOW-dee","example":"The sky is cloudy now.","exampleArabic":"السماء غائمة الآن."},
+        {"id":"a2_rainy","english":"rainy","arabic":"ممطر","pronunciation":"RAY-nee","example":"Take an umbrella on rainy days.","exampleArabic":"خذ مظلة في الأيام الممطرة."},
+        {"id":"a2_cold","english":"cold","arabic":"بارد","pronunciation":"kohld","example":"It gets cold at night.","exampleArabic":"يصبح الجو باردًا ليلًا."},
+        {"id":"a2_warm","english":"warm","arabic":"دافئ","pronunciation":"wawm","example":"The water feels warm.","exampleArabic":"يبدو الماء دافئًا."}
+      ]
+    },
+    {
+      "id": "a2_travel",
+      "title": "Travel",
+      "titleArabic": "السفر",
+      "topic": "Travel",
+      "topicArabic": "السفر",
+      "order": 4,
+      "words": [
+        {"id":"a2_journey","english":"journey","arabic":"رحلة","pronunciation":"JER-nee","example":"The journey takes two hours.","exampleArabic":"تستغرق الرحلة ساعتين."},
+        {"id":"a2_arrive","english":"arrive","arabic":"يصل","pronunciation":"uh-RYV","example":"We arrive at the hotel at noon.","exampleArabic":"نصل إلى الفندق عند الظهر."},
+        {"id":"a2_leave","english":"leave","arabic":"يغادر","pronunciation":"leev","example":"They leave early tomorrow.","exampleArabic":"يغادرون مبكرًا غدًا."},
+        {"id":"a2_luggage","english":"luggage","arabic":"أمتعة","pronunciation":"LUG-ij","example":"Her luggage is beside the door.","exampleArabic":"أمتعتها بجانب الباب."},
+        {"id":"a2_airport","english":"airport","arabic":"مطار","pronunciation":"AIR-port","example":"The airport is outside the city.","exampleArabic":"المطار خارج المدينة."},
+        {"id":"a2_passport","english":"passport","arabic":"جواز سفر","pronunciation":"PASS-port","example":"Keep your passport in a safe place.","exampleArabic":"احتفظ بجواز سفرك في مكان آمن."}
+      ]
+    },
+    {
+      "id": "a2_shopping",
+      "title": "Shopping",
+      "titleArabic": "التسوق",
+      "topic": "Shopping",
+      "topicArabic": "التسوق",
+      "order": 5,
+      "words": [
+        {"id":"a2_price","english":"price","arabic":"سعر","pronunciation":"prys","example":"What is the price of this bag?","exampleArabic":"ما سعر هذه الحقيبة؟"},
+        {"id":"a2_cost","english":"cost","arabic":"يكلف","pronunciation":"kost","example":"How much does this book cost?","exampleArabic":"كم يكلف هذا الكتاب؟"},
+        {"id":"a2_cheap","english":"cheap","arabic":"رخيص","pronunciation":"cheep","example":"These shoes are cheap.","exampleArabic":"هذه الأحذية رخيصة."},
+        {"id":"a2_expensive","english":"expensive","arabic":"غالٍ","pronunciation":"ik-SPEN-siv","example":"That watch is too expensive.","exampleArabic":"تلك الساعة غالية جدًا."},
+        {"id":"a2_size","english":"size","arabic":"مقاس","pronunciation":"syz","example":"Do you have this shirt in my size?","exampleArabic":"هل لديكم هذا القميص بمقاسي؟"},
+        {"id":"a2_pay","english":"pay","arabic":"يدفع","pronunciation":"pay","example":"I pay for the groceries by card.","exampleArabic":"أدفع ثمن البقالة بالبطاقة."}
+      ]
     }
   ]
 }

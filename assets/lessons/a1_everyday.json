@@ -53,6 +53,54 @@
         {"id":"a1_walk","english":"walk","arabic":"يمشي","pronunciation":"wawk","example":"They walk to school.","exampleArabic":"يمشون إلى المدرسة."},
         {"id":"a1_tired","english":"tired","arabic":"متعب","pronunciation":"tyerd","example":"I am tired after work.","exampleArabic":"أنا متعب بعد العمل."}
       ]
+    },
+    {
+      "id": "a1_food",
+      "title": "Food",
+      "titleArabic": "الطعام",
+      "topic": "Food and drink",
+      "topicArabic": "الطعام والشراب",
+      "order": 4,
+      "words": [
+        {"id":"a1_bread","english":"bread","arabic":"خبز","pronunciation":"bred","example":"I eat bread with cheese.","exampleArabic":"آكل الخبز مع الجبن."},
+        {"id":"a1_rice","english":"rice","arabic":"أرز","pronunciation":"rys","example":"We have rice for lunch.","exampleArabic":"نتناول الأرز على الغداء."},
+        {"id":"a1_egg","english":"egg","arabic":"بيضة","pronunciation":"eg","example":"She cooks an egg for breakfast.","exampleArabic":"تطبخ بيضة على الإفطار."},
+        {"id":"a1_fruit","english":"fruit","arabic":"فاكهة","pronunciation":"froot","example":"Fruit is a healthy snack.","exampleArabic":"الفاكهة وجبة خفيفة صحية."},
+        {"id":"a1_breakfast","english":"breakfast","arabic":"إفطار","pronunciation":"BREK-fəst","example":"Breakfast is at seven.","exampleArabic":"الإفطار في السابعة."},
+        {"id":"a1_dinner","english":"dinner","arabic":"عشاء","pronunciation":"DIN-er","example":"We eat dinner at home.","exampleArabic":"نتناول العشاء في المنزل."}
+      ]
+    },
+    {
+      "id": "a1_family",
+      "title": "Family",
+      "titleArabic": "العائلة",
+      "topic": "People",
+      "topicArabic": "الأشخاص",
+      "order": 5,
+      "words": [
+        {"id":"a1_mother","english":"mother","arabic":"أم","pronunciation":"MUTH-er","example":"My mother works at a school.","exampleArabic":"تعمل أمي في مدرسة."},
+        {"id":"a1_father","english":"father","arabic":"أب","pronunciation":"FA-thər","example":"His father is a doctor.","exampleArabic":"والده طبيب."},
+        {"id":"a1_sister","english":"sister","arabic":"أخت","pronunciation":"SIS-ter","example":"I have one sister.","exampleArabic":"لدي أخت واحدة."},
+        {"id":"a1_brother","english":"brother","arabic":"أخ","pronunciation":"BRUTH-er","example":"My brother is at home.","exampleArabic":"أخي في المنزل."},
+        {"id":"a1_child","english":"child","arabic":"طفل","pronunciation":"chyld","example":"The child is playing.","exampleArabic":"الطفل يلعب."},
+        {"id":"a1_family","english":"family","arabic":"عائلة","pronunciation":"FAM-ə-lee","example":"My family lives in Amman.","exampleArabic":"تعيش عائلتي في عمّان."}
+      ]
+    },
+    {
+      "id": "a1_places",
+      "title": "Places in town",
+      "titleArabic": "أماكن في المدينة",
+      "topic": "Places",
+      "topicArabic": "الأماكن",
+      "order": 6,
+      "words": [
+        {"id":"a1_school","english":"school","arabic":"مدرسة","pronunciation":"skool","example":"The school is near my house.","exampleArabic":"المدرسة قريبة من منزلي."},
+        {"id":"a1_shop","english":"shop","arabic":"متجر","pronunciation":"shop","example":"This shop sells fresh bread.","exampleArabic":"يبيع هذا المتجر خبزًا طازجًا."},
+        {"id":"a1_street","english":"street","arabic":"شارع","pronunciation":"street","example":"Our street is quiet.","exampleArabic":"شارعنا هادئ."},
+        {"id":"a1_city","english":"city","arabic":"مدينة","pronunciation":"SIT-ee","example":"The city is busy today.","exampleArabic":"المدينة مزدحمة اليوم."},
+        {"id":"a1_park","english":"park","arabic":"حديقة","pronunciation":"park","example":"The children play in the park.","exampleArabic":"يلعب الأطفال في الحديقة."},
+        {"id":"a1_bus","english":"bus","arabic":"حافلة","pronunciation":"bus","example":"I take the bus to school.","exampleArabic":"أستقل الحافلة إلى المدرسة."}
+      ]
     }
   ]
 }

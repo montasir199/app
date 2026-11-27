@@ -9,7 +9,7 @@ Kalima is an offline-first Flutter app for Arabic speakers learning English voca
 - Listening, meaning-choice, recall, and spelling practice, plus a review queue for missed words.
 - Local progress, expanding spaced-repetition intervals, a daily learning streak, and review of missed or due words.
 - Responsive layouts, Arabic RTL, visible lesson-loading errors, and accessible labels.
-- Bundled A1 and A2 lesson content; no external media assets are required.
+- Bundled A1 and A2 content across 11 lessons and 66 words; no external media assets are required.
 
 ## Run
 
@@ -50,3 +50,5 @@ then run `flutter run -d <device-id>`. Free personal signing is intended for
 testing from Xcode and does not provide a distributable IPA.
 
 The app's default interface language is Arabic. The content is bundled in `assets/lessons/`, and its schema is validated by `Curriculum.fromJson` and the lesson validation command. Adding accounts or synchronization would require a separate product and backend decision.
+
+Pronunciation hints are simple learner-friendly cues rather than a formal phonetic transcription. Have lesson translations, examples, and pronunciation reviewed before publishing a production curriculum.
