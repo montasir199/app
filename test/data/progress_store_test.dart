@@ -82,11 +82,11 @@ void main() {
   });
 
   test('loads progress saved before review scheduling was added', () {
-    final progress = ProgressData.fromJson({
-      'masteredWordIds': ['hello'],
-      'mistakeCounts': {},
+    final progress = ProgressData.fromJson(<String, dynamic>{
+      'masteredWordIds': <String>['hello'],
+      'mistakeCounts': <String, dynamic>{},
       'lastLessonId': 'greetings',
-      'lastWordIndex': 1,
+      'lastWordIndex': 0,
     });
 
     expect(progress.masteredWordIds, {'hello'});
