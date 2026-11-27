@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "level": {
+    "id": "a1",
+    "title": "A1 Beginner",
+    "titleArabic": "المستوى A1 · مبتدئ"
+  },
+  "lessons": [
+    {
+      "id": "a1_greetings",
+      "title": "Greetings",
+      "titleArabic": "التحيات والتعارف",
+      "topic": "Everyday English",
+      "topicArabic": "الإنجليزية اليومية",
+      "order": 1,
+      "words": [
+        {"id":"a1_hello","english":"hello","arabic":"مرحبًا","pronunciation":"heh-LOH","example":"Hello, my name is Sara.","exampleArabic":"مرحبًا، اسمي سارة."},
+        {"id":"a1_goodbye","english":"goodbye","arabic":"وداعًا","pronunciation":"good-BYE","example":"Goodbye, see you tomorrow.","exampleArabic":"وداعًا، أراك غدًا."},
+        {"id":"a1_please","english":"please","arabic":"من فضلك","pronunciation":"pleez","example":"Please sit here.","exampleArabic":"من فضلك اجلس هنا."},
+        {"id":"a1_thanks","english":"thank you","arabic":"شكرًا لك","pronunciation":"THANK yoo","example":"Thank you for your help.","exampleArabic":"شكرًا لك على مساعدتك."},
+        {"id":"a1_name","english":"name","arabic":"اسم","pronunciation":"naym","example":"What is your name?","exampleArabic":"ما اسمك؟"},
+        {"id":"a1_friend","english":"friend","arabic":"صديق","pronunciation":"frend","example":"Ali is my friend.","exampleArabic":"علي صديقي."}
+      ]
+    },
+    {
+      "id": "a1_home",
+      "title": "At home",
+      "titleArabic": "في المنزل",
+      "topic": "Home",
+      "topicArabic": "المنزل",
+      "order": 2,
+      "words": [
+        {"id":"a1_house","english":"house","arabic":"منزل","pronunciation":"hows","example":"Their house is near the park.","exampleArabic":"منزلهم قريب من الحديقة."},
+        {"id":"a1_room","english":"room","arabic":"غرفة","pronunciation":"room","example":"My room has a big window.","exampleArabic":"في غرفتي نافذة كبيرة."},
+        {"id":"a1_door","english":"door","arabic":"باب","pronunciation":"dor","example":"Please close the door.","exampleArabic":"من فضلك أغلق الباب."},
+        {"id":"a1_table","english":"table","arabic":"طاولة","pronunciation":"TAY-bəl","example":"The book is on the table.","exampleArabic":"الكتاب على الطاولة."},
+        {"id":"a1_water","english":"water","arabic":"ماء","pronunciation":"WAW-ter","example":"I drink water every day.","exampleArabic":"أشرب الماء كل يوم."},
+        {"id":"a1_window","english":"window","arabic":"نافذة","pronunciation":"WIN-doh","example":"Open the window, please.","exampleArabic":"افتح النافذة من فضلك."}
+      ]
+    },
+    {
+      "id": "a1_daily",
+      "title": "Daily life",
+      "titleArabic": "الحياة اليومية",
+      "topic": "Daily routines",
+      "topicArabic": "الروتين اليومي",
+      "order": 3,
+      "words": [
+        {"id":"a1_morning","english":"morning","arabic":"صباح","pronunciation":"MOR-ning","example":"I walk in the morning.","exampleArabic":"أمشي في الصباح."},
+        {"id":"a1_food","english":"food","arabic":"طعام","pronunciation":"food","example":"The food is ready.","exampleArabic":"الطعام جاهز."},
+        {"id":"a1_work","english":"work","arabic":"عمل","pronunciation":"werk","example":"I go to work by bus.","exampleArabic":"أذهب إلى العمل بالحافلة."},
+        {"id":"a1_read","english":"read","arabic":"يقرأ","pronunciation":"reed","example":"We read a story together.","exampleArabic":"نقرأ قصة معًا."},
+        {"id":"a1_walk","english":"walk","arabic":"يمشي","pronunciation":"wawk","example":"They walk to school.","exampleArabic":"يمشون إلى المدرسة."},
+        {"id":"a1_tired","english":"tired","arabic":"متعب","pronunciation":"tyerd","example":"I am tired after work.","exampleArabic":"أنا متعب بعد العمل."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+name: Flutter
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter create --platforms android .
+      - run: flutter pub get
+      - run: dart run tool/validate_lessons.dart
+      - run: flutter analyze
+      - run: flutter test
+      - run: flutter build apk --debug

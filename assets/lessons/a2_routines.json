@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "level": {
+    "id": "a2",
+    "title": "A2 Elementary",
+    "titleArabic": "المستوى A2 · أساسي"
+  },
+  "lessons": [
+    {
+      "id": "a2_routines",
+      "title": "Daily routines",
+      "titleArabic": "العادات اليومية",
+      "topic": "Routines",
+      "topicArabic": "العادات",
+      "order": 1,
+      "words": [
+        {"id":"a2_usually","english":"usually","arabic":"عادةً","pronunciation":"YOO-zhoo-uh-lee","example":"I usually have tea after lunch.","exampleArabic":"أشرب الشاي عادةً بعد الغداء."},
+        {"id":"a2_early","english":"early","arabic":"مبكرًا","pronunciation":"ER-lee","example":"She gets up early on weekdays.","exampleArabic":"تستيقظ مبكرًا في أيام الأسبوع."},
+        {"id":"a2_busy","english":"busy","arabic":"مشغول","pronunciation":"BIZ-ee","example":"He is busy this afternoon.","exampleArabic":"هو مشغول بعد ظهر اليوم."},
+        {"id":"a2_prepare","english":"prepare","arabic":"يحضّر","pronunciation":"pri-PAIR","example":"We prepare dinner together.","exampleArabic":"نحضّر العشاء معًا."},
+        {"id":"a2_relax","english":"relax","arabic":"يسترخي","pronunciation":"ri-LAKS","example":"I relax by reading a book.","exampleArabic":"أسترخي بقراءة كتاب."},
+        {"id":"a2_weekend","english":"weekend","arabic":"عطلة نهاية الأسبوع","pronunciation":"WEEK-end","example":"They visit family at the weekend.","exampleArabic":"يزورون العائلة في عطلة نهاية الأسبوع."}
+      ]
+    },
+    {
+      "id": "a2_around_town",
+      "title": "Around town",
+      "titleArabic": "في أرجاء المدينة",
+      "topic": "Places",
+      "topicArabic": "الأماكن",
+      "order": 2,
+      "words": [
+        {"id":"a2_market","english":"market","arabic":"سوق","pronunciation":"MAR-kit","example":"The market closes at six.","exampleArabic":"يغلق السوق عند السادسة."},
+        {"id":"a2_station","english":"station","arabic":"محطة","pronunciation":"STAY-shən","example":"The station is across the street.","exampleArabic":"المحطة في الجهة المقابلة من الشارع."},
+        {"id":"a2_turn","english":"turn","arabic":"ينعطف","pronunciation":"tern","example":"Turn left at the next street.","exampleArabic":"انعطف يسارًا عند الشارع التالي."},
+        {"id":"a2_nearby","english":"nearby","arabic":"بالقرب","pronunciation":"NEER-by","example":"There is a pharmacy nearby.","exampleArabic":"توجد صيدلية بالقرب من هنا."},
+        {"id":"a2_ticket","english":"ticket","arabic":"تذكرة","pronunciation":"TIK-it","example":"I need a ticket to the city center.","exampleArabic":"أحتاج إلى تذكرة إلى وسط المدينة."},
+        {"id":"a2_cross","english":"cross","arabic":"يعبر","pronunciation":"kraws","example":"Cross the road at the lights.","exampleArabic":"اعبر الطريق عند إشارة المرور."}
+      ]
+    }
+  ]
+}
