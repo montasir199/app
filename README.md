@@ -29,4 +29,24 @@ flutter test
 flutter analyze
 ```
 
+## Install on a phone
+
+### Android
+
+Every successful GitHub Actions run publishes a debug APK named
+`kalima-android-debug-apk`. Open the run under the repository's **Actions**
+tab and download it from **Artifacts**. Transfer `app-debug.apk` to the phone
+and allow installation from the app used to open the file if Android asks.
+
+### iPhone with a free Apple ID
+
+An iPhone requires an app signed by Apple. The GitHub Actions workflow can
+build the Android APK, but an unsigned IPA cannot be installed on a real
+iPhone. To test with a free Apple ID, use a Mac with Xcode: generate the iOS
+runner with `flutter create --platforms ios .`, open
+`ios/Runner.xcworkspace`, sign in to Xcode with the Apple ID, select the
+Personal Team under **Signing & Capabilities**, connect and trust the iPhone,
+then run `flutter run -d <device-id>`. Free personal signing is intended for
+testing from Xcode and does not provide a distributable IPA.
+
 The app's default interface language is Arabic. The content is bundled in `assets/lessons/`, and its schema is validated by `Curriculum.fromJson` and the lesson validation command. Adding accounts or synchronization would require a separate product and backend decision.
